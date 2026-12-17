@@ -1,3 +1,5 @@
+import metadata from '../package.json' with {type:'json'}
+import {demo} from './demo.mjs'
 import {ApiPromise,HttpProvider} from '@polkadot/api'
 import {setTimeout as delay} from 'node:timers/promises'
 import {address,checkAddress,rules,snapshot,units} from './status.mjs'
@@ -127,6 +129,23 @@ async function loop(until){
 }
 async function main(args){
   const [cmd='status',flag,n]=args
+  if(args.length===1){
+    if(cmd==='--version')return console.log(metadata.version)
+    if(cmd==='demo')return print(demo())
+    if(cmd==='--help'||cmd==='-h')return console.log(`FLOP Testnet Agent v${metadata.version}
+Usage: node src/cli.mjs [command]
+
+  demo             Compare synthetic quotes offline
+  status           Read finalized network status (default)
+  market           Compare advertised escrow by model
+  probe            Check offers and fees for FLOP_ADDRESS
+  init             Create a local ledger for FLOP_ADDRESS
+  live --until N   Sign on Testnet up to N cumulative attempts (1-30, batches of 10)
+  stop             Write a persistent stop marker for FLOP_ADDRESS
+  --version        Print the installed version
+
+Only live can sign. Read SECURITY.md and docs/OPERATIONS.md first.`)
+  }
   if(cmd==='live'){
     need(args.length===3&&flag==='--until'&&/^(?:[1-9]|[12][0-9]|30)$/.test(n),'USAGE_LIVE_UNTIL')
     return exclusive(()=>loop(Number(n)))

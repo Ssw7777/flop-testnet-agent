@@ -13,3 +13,6 @@
 !/test/*.test.mjs
 !/docs/
 !/docs/*.md
+!/docs/banner.svg
+!/README.en.md
+!/CONTRIBUTING.md

@@ -3,6 +3,11 @@ import {floor,ceiling} from './limits.mjs'
 import {createHash} from 'node:crypto'
 export async function marketTask(block,fees,previous){
   const [models,feed]=await Promise.all([get('https://gateway.testnet.flop.network/v1/models'),get('https://mailbox.testnet.flop.network/api/session-offers?limit=100')])
+  return buildMarketTask(models,feed,block,fees,previous)
+}
+
+// Keep data acquisition separate so the offline demo uses the same filters as market.
+export function buildMarketTask(models,feed,block,fees,previous){
   const catalog=new Map(models.data.filter(m=>/^[a-z0-9._/-]{1,100}$/i.test(m.id)).map(m=>[m['x-flop'].model_hash,m.id]))
   const byModel=new Map()
   for(const {offer:o,onChainFacts:f} of feed.data){

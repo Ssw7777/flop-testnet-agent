@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">FLOP Testnet Agent</title>
+  <desc id="desc">Community command-line client for miner discovery, inference and settlement. Three network paths connect to a stack of compute layers.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".2">
+      <stop stop-color="#091422"/><stop offset=".58" stop-color="#0c1d30"/><stop offset="1" stop-color="#102639"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#1cf4cd" stop-opacity=".19"/><stop offset="1" stop-color="#1cf4cd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#affff0"/><stop offset="1" stop-color="#32d6c3"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#287e97"/><stop offset=".5" stop-color="#4cdacd"/><stop offset=".501" stop-color="#137b83"/><stop offset="1" stop-color="#195273"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="44" patternUnits="userSpaceOnUse">
+      <path d="M0 0 80 44M0 44 80 0" stroke="#82d4f8" stroke-width=".75" opacity=".15"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="#000"/><stop offset=".36" stop-color="#fff"/></linearGradient>
+    <mask id="cut"><rect x="580" width="620" height="300" fill="url(#fade)"/></mask>
+    <g id="plane" stroke-linejoin="round">
+      <path d="M-119 0V16L0 82 119 16V0" fill="url(#edge)" stroke="#68e4dc"/>
+      <path d="M-119 0 0-66 119 0 0 66Z" fill="currentColor" stroke="#8cf9eb" stroke-width="1.5"/>
+      <path d="M-102 0 0-56 102 0 0 56Z" fill="none" stroke="#9cf6f2" opacity=".38"/>
+      <path d="M-90 24l27 15M-53 44l5 3M-40 51l5 3" stroke="#d3fff7" stroke-width="3"/>
+    </g>
+    <g id="port"><circle r="10" fill="#102639" stroke="#52e5d3" stroke-width="1.5"/><circle r="4" fill="#88ffdf"/></g>
+    <clipPath id="corners"><rect width="1200" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect x="580" width="620" height="300" fill="url(#grid)" mask="url(#cut)"/>
+    <ellipse cx="957" cy="158" rx="275" ry="200" fill="url(#halo)"/>
+    <g fill="none" stroke="#50d7cd" stroke-width="2" stroke-linejoin="round">
+      <path d="m703 65 60 33 44-24 130 71M726 225l80-44 30 16 80-44M1014 158l91-50 40 22 80-44"/>
+      <path d="M723 320l173-95m147-53 111 61 60-33M878-12l89 49 53-29 65 35" opacity=".45"/>
+      <path d="m744 156 35-19 102 56M1070 186l44 24 53-29" stroke-dasharray="4 7" opacity=".75"/>
+    </g>
+    <use xlink:href="#port" x="703" y="65"/><use xlink:href="#port" x="726" y="225"/>
+    <use xlink:href="#port" x="1145" y="130"/><use xlink:href="#port" x="1154" y="233"/>
+    <g transform="translate(953 108)">
+      <use xlink:href="#plane" y="76" color="#133d55"/>
+      <use xlink:href="#plane" y="38" color="#19566c"/>
+      <use xlink:href="#plane" color="#238997"/>
+      <path d="M-119 0 0-66 119 0 0 66Z" fill="url(#top)" stroke="#c8fff5" stroke-width="2"/>
+      <g transform="matrix(.95 .52 -.95 .52 0 -1)" fill="#0a2a3c">
+        <path d="M-29-29h60v14h-60zM-29-7h45V7h-45zM-29 15h28v14h-28z"/>
+      </g>
+    </g>
+    <g transform="translate(66 61)" fill="#6ef2d5">
+      <path d="M0 0h33l-4 7H0zm0 11h25l-4 7H0zm0 11h17l-4 7H0z"/>
+      <text x="49" y="22" font-family="Consolas, monospace" font-weight="bold" font-size="19" letter-spacing="3.2">COMMUNITY CLI</text>
+    </g>
+    <text x="62" y="171" fill="#f2f8ff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="65" letter-spacing="-2.3">FLOP Testnet Agent</text>
+    <text x="67" y="229" fill="#bed0e1" font-family="Arial, Helvetica, sans-serif" font-size="25">Miner discovery<tspan dx="10" fill="#55decb">/</tspan><tspan dx="10">Inference</tspan><tspan dx="10" fill="#55decb">/</tspan><tspan dx="10">Settlement</tspan></text>
+  </g>
+</svg>
